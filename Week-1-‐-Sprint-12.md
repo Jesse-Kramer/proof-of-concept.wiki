@@ -6,6 +6,9 @@ Om 14:00 hadden we een briefing bij de opdrachtgever. Dit ging er goed, ze waren
 We hebben alles verwerkt in de debriefing en dit naar ze opgestuurd. Hieronder kun je de debriefing vinden:
 [Link debriefing](-)
 
+### Bouwen
+
+
 ## Dinsdag - 04-06-2024
 
 ## Woensdag - 05-06-2024
