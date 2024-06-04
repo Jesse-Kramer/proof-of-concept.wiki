@@ -26,7 +26,64 @@ Gisteravond heb ik al even kunnen kijken naar de directus data, maar omdat ik no
 Omdat ik al Figma designs had gekregen hoefde ik geen ontwerpen meer te maken. De figma designs kun je [hier](https://www.figma.com/design/7MRqNISwfDsh8aolpEaTjl/FDND-opdracht-AccessDash-Scan-Results?node-id=0-1&t=qx4hmg3lZuVg9dia-0) vinden.
 
 ### Bouwen
-Ik ben begonnen met het verbinden van de API en de data er uit te halen. 
+Ik ben begonnen met het verbinden van de API en de data er uit te halen. Dit ging eigenlijk erg gemakkelijk. Ik had in het begin wat kleine problemen met het fetchen van de Data. Uiteindelijk zag ik dat dit gewoon een simpele typfout was.
+
+Hieronder staat een stukje van de server.js
+```JS
+// Sites for now
+const sites = {}
+
+// GET route for the index page
+app.get('/', function (request, response) {
+
+    // Fetch categories and posts concurrently
+    Promise.all([
+        fetchJson(`${apiURL}/frd_site`)
+    ])
+    .then(([siteData]) => {
+
+        siteData.data.forEach(site => {
+            sites[site.title] = site.id;
+        });
+
+        // Render index.ejs and pass the siteData as sites
+        response.render("index.ejs", { sites: siteData.data });
+    })
+    .catch((error) => {
+        console.error('Error fetching data:', error);
+        response.status(500).send('Error fetching data');
+    });
+});
+
+// GET route for scans
+app.get("/:siteTitle/",function(req,res){
+
+    let siteTitle = req.params.siteTitle;
+    let siteID = sites[siteTitle]
+
+	Promise.all([
+		fetchJson(`${apiURL}/frd_site/${siteID}`),
+        fetchJson(`${apiURL}/frd_scans?filter[frd_site_id][_eq]=${siteID}`),
+	])
+    .then(([siteData, scanData]) => {
+
+        if (siteID === undefined) {
+            res.render("404.ejs")
+        } else {
+            res.render("details.ejs", {
+                site: siteData.data,
+                scans: scanData.data,
+            });
+        }
+    })
+    .catch((error) => {
+        // Handle error if fetching data fails
+        console.error("Error fetching data:", error);
+        res.status(404).send("Post not found");
+    });
+});
+
+```
 
 ## Woensdag - 05-06-2024
 
