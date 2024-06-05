@@ -86,6 +86,16 @@ app.get("/:siteTitle/",function(req,res){
 ```
 
 ## Woensdag - 05-06-2024
+### Bouwen
+Vandaag heb ik voornamelijk de carousel functie gebouwd. Dit was wel even kijken, maar het is gelukt!
+
+Meer informatie wordt toegevoegd
+
+### Pre-CSS Day
+N/A
+
+### Bouwen
+Na de Pre-CSS Day heb ik de view-transition kunnen toepassen. Nog niet helemaal hoe ik wil, maar dat wil ik morgen gaan doen.
 
 ## Donderdag - 06-06-2024
 
