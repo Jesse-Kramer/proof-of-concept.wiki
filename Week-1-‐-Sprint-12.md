@@ -160,3 +160,5 @@ section#toegankelijkheid {
 	grid-area: 7 / 1 / 11 / 4;
 }
 ```
+
+![Carousel](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/bf302639-97af-409f-8a8b-51e50365fdf4)
