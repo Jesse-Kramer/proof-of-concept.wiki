@@ -98,7 +98,9 @@ Bekijk deze in mijn We ❤️ Web. Link: N/A
 Na de Pre-CSS Day heb ik de view-transition kunnen toepassen. Nog niet helemaal hoe ik wil, maar dat wil ik morgen gaan doen.
 
 ## Donderdag - 06-06-2024
-### Bouwen vandaag ben ik verder gegaan met de carousel. Eerst merkte ik dat de carousel nog niet helemaal goed liep. Ik moest de API url nog aanpassen waardoor er beter gefilterd werd op datum. Ook was de carousel nog infinite. Dat wilde ik juist niet, ik wilde dat je begon op de laatste scan en dan niet kan naar een "niet bestaande" volgende scan. Dit heb ik gedaan doormiddel van nextElementSibling. Zie hieronder een voorbeeld.
+### Bouwen 
+
+Vandaag ben ik verder gegaan met de carousel. Eerst merkte ik dat de carousel nog niet helemaal goed liep. Ik moest de API url nog aanpassen waardoor er beter gefilterd werd op datum. Ook was de carousel nog infinite. Dat wilde ik juist niet, ik wilde dat je begon op de laatste scan en dan niet kan naar een "niet bestaande" volgende scan. Dit heb ik gedaan doormiddel van nextElementSibling. Zie hieronder een voorbeeld.
 ```JS 
 const prevSlide = currentSlide.nextElementSibling; 
 ```
