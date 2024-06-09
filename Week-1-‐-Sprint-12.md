@@ -161,4 +161,5 @@ section#toegankelijkheid {
 }
 ```
 
-![Carousel](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/bf302639-97af-409f-8a8b-51e50365fdf4)
+### Preview
+<img width="800" alt="Opracht" src="https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/bf302639-97af-409f-8a8b-51e50365fdf4">
