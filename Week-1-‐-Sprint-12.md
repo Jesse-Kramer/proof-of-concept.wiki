@@ -92,11 +92,71 @@ Vandaag heb ik voornamelijk de carousel functie gebouwd. Dit was wel even kijken
 Meer informatie wordt toegevoegd
 
 ### Pre-CSS Day
-N/A
+Bekijk deze in mijn We ❤️ Web. Link: N/A
 
 ### Bouwen
 Na de Pre-CSS Day heb ik de view-transition kunnen toepassen. Nog niet helemaal hoe ik wil, maar dat wil ik morgen gaan doen.
 
 ## Donderdag - 06-06-2024
+### Bouwen vandaag ben ik verder gegaan met de carousel. Eerst merkte ik dat de carousel nog niet helemaal goed liep. Ik moest de API url nog aanpassen waardoor er beter gefilterd werd op datum. Ook was de carousel nog infinite. Dat wilde ik juist niet, ik wilde dat je begon op de laatste scan en dan niet kan naar een "niet bestaande" volgende scan. Dit heb ik gedaan doormiddel van nextElementSibling. Zie hieronder een voorbeeld.
+```JS 
+const prevSlide = currentSlide.nextElementSibling; 
+```
+Voor de slides moest ik toevoegen dat in de JavaScript de direction werd doorgegeven. De uitleg lees je hier: [Same-document view transitions](https://developer.chrome.com/docs/web-platform/view-transitions/same-document#view-transition-types). Dit heb ik geimplenmenteerd in mijn code.
+
+```JS
+        direction = 'backwards';
+        if (!prevSlide) {
+            prevBtns.disabled = true;
+        } else {
+            if (!document.startViewTransition) {
+                currentSlide.classList.remove('active');
+                prevSlide.classList.add('active');
+                return;
+            }
+            
+            // With a transition:
+           document.startViewTransition({
+            update: () => {
+                currentSlide.classList.remove('active');
+                prevSlide.classList.add('active');
+            },
+            types: [direction],
+        });
+        }
+    }
+```
+
+Ik merkte dat het nog niet helemaal was zoals ik het wilde. De bovenbalk bewoog ook mee waardoor je niet helemaal het carousel gevoel heeft. Dit wil ik morgen gaan fixen.
 
 ## Vrijdag - 07-06-2024
+### Bouwen
+De carousel werkte nog niet helemaal zoals ik wilde, dit heb ik hierboven beschreven.
+Ik heb hier verschillende oplossingen voor bedacht maar niks werkte. Uiteindelijk bleek de oplossing best makkelijk. Ik moest om alles wat ik een view-transition wilde geven een div zetten. Zo kon ik alleen deze div een view-transition geven. Hier moest ik wel weer de hele grid gaan veranderen, maar dit is wel gelukt. Bekijk hieronder mijn nieuwe grid.
+
+```CSS
+div.carousel-item.active > .grid-container {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	grid-template-rows: repeat(10, 1fr);
+	gap: 20px;
+	height: 100vh;
+	width: 100vw;
+}
+
+section#sidebar { 
+	grid-area: 1 / 4 / 11 / 5;
+}
+
+section#score { 
+	grid-area: 1 / 1 / 4 / 4;
+}
+
+section#foutmeldingen { 
+	grid-area: 4 / 1 / 7 / 4;
+}
+
+section#toegankelijkheid { 
+	grid-area: 7 / 1 / 11 / 4;
+}
+```
