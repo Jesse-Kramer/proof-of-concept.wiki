@@ -92,7 +92,7 @@ Vandaag heb ik voornamelijk de carousel functie gebouwd. Dit was wel even kijken
 Meer informatie wordt toegevoegd
 
 ### Pre-CSS Day
-Bekijk deze in mijn We ❤️ Web. Link: N/A
+Bekijk deze in mijn We ❤️ Web. Link: [Bekijk hier](https://github.com/Jesse-Kramer/we-love-web-notes/wiki/Pre%E2%80%90CSS-day-%E2%80%90-05%E2%80%9006%E2%80%902024)
 
 ### Bouwen
 Na de Pre-CSS Day heb ik de view-transition kunnen toepassen. Nog niet helemaal hoe ik wil, maar dat wil ik morgen gaan doen.
