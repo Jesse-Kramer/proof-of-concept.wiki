@@ -370,6 +370,13 @@ scans.forEach((scan, index) => {
 
 
 ## Woensdag - 19-06-2024
+To do:
+* Documentatie afronden
+* Style fixes
+* Responsive?
+* Laatste chart fixen
+* Readme
+
 
 ## Donderdag - 20-06-2024 (Sprint review)
 
