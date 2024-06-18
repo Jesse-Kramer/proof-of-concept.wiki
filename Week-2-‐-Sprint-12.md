@@ -1,5 +1,5 @@
-Minder documentatie deze week, bekijk vorige of volgende week voor meer documentatie en informatie!
-###
+**Let op:** Minder documentatie deze week, bekijk vorige of volgende week voor meer documentatie en informatie!
+***
 
 ## Maandag - 10-06-2024
 ### Analyseren
