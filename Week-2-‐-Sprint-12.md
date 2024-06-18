@@ -1,3 +1,6 @@
+Minder documentatie deze week, bekijk vorige of volgende week voor meer documentatie en informatie!
+###
+
 ## Maandag - 10-06-2024
 ### Analyseren
 Ik heb eerst gekeken wat er nog beter kon aan mijn coden.
