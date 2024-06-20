@@ -495,5 +495,6 @@ Ik heb de website live gezet via [render](https://render.com/).
 Bekijk [hier](https://proof-of-concept-eakt.onrender.com/) de site.
 
 ### Review
+* Spacing
 
 ## Vrijdag - 21-06-2024
