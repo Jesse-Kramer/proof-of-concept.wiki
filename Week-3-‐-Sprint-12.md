@@ -370,6 +370,94 @@ scans.forEach((scan, index) => {
 
 
 ## Woensdag - 19-06-2024
+### Analyseren
+1 van de belangrijkste dingen/regels. Mobiel responsive, onze opdrachtgever wilde dit niet. Toch heb ik besloten dit wel te maken.
+
+### Bouwen
+Gelukkig hoefde ik hier niet veel voor te veranderen. Alleen een paar regels CSS.
+
+```CSS
+/* Media queries */
+@media screen and (max-width: 1080px) {
+	:root {
+		/* Sizes */
+		--title-size: 31px;
+		--small-title-size: 23px;
+		--score-size: 35px;
+		--text-size: 15px;
+		--small-text-size: 13px;
+	}
+
+	div.carousel-item > .grid-container {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-rows: max-content;
+	}
+	
+	section.score { 
+		grid-area: 1 / 1 / 2 / 4;
+	}
+
+	section.sidebar { 
+		grid-area: 2 / 1 / 3 / 4;
+		overflow: scroll;
+		justify-content: flex-start;
+	}
+
+	section.sidebar > article {
+		max-width: 230px;
+	}
+	
+	section.foutmeldingen { 
+		grid-area: 3 / 1 / 4 / 4;
+	}
+	
+	section.toegankelijkheid { 
+		grid-area: 4 / 1 / 5 / 4;
+	}
+
+	.toegankelijkheids-chart, .error-chart {
+		overflow: scroll;
+	}
+
+	.scan-results{
+		gap: 20px;
+	}
+
+	article picture img {
+		width: 75%;
+	}
+}
+
+@media screen and (max-width: 1300px) {
+	.grid-container,
+	section.information {
+		padding: 0 20px 0 20px;
+	}
+}
+
+@media screen and (max-width: 530px) {
+	section.information {
+		flex-direction: column;
+		gap: 20px;
+	}
+
+	section.sidebar > article {
+		width: 175px;
+	}
+}
+
+@media screen and (max-width: 420px) {
+	section.sidebar > article {
+		width: 150px;
+	}
+
+	.scan-result-chart {
+		overflow: visible;
+	}
+}
+```
+
 To do:
 * Documentatie afronden
 * Style fixes
@@ -379,5 +467,33 @@ To do:
 
 
 ## Donderdag - 20-06-2024 (Sprint review)
+### Testen
+#### Validator
+Ik heb nog wat getest via de validator
+**Voor de aanpassingen**
+![image](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/1fa86f80-fed2-48b9-8ddc-99f5cd830272)
+Errors zoals:
+* Duplicate id's
+* Kleine style fixes
+
+**Na de aanpassingen**
+![image](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/01dc4778-a1c6-4fa8-a3a2-641328de2fef)
+
+#### Lighthouse
+**Desktop**
+
+Wow, dit had ik niet verwacht. Bijzonder goede score.
+![image](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/60b322d4-8855-4248-a6b0-1791598ccabc)
+
+**Mobiel**
+
+Op mobiel natuurlijk een mindere score, maar dit komt ook omdat ik het gister nog snel Mobile responsive wilde maken.
+![image](https://github.com/Jesse-Kramer/proof-of-concept/assets/91184609/bbad98e7-11b7-44b7-9165-a7aed8424abd)
+
+### Integreren
+Ik heb de website live gezet via [render](https://render.com/). 
+Bekijk [hier](https://proof-of-concept-eakt.onrender.com/) de site.
+
+### Review
 
 ## Vrijdag - 21-06-2024
