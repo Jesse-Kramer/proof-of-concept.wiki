@@ -495,6 +495,14 @@ Ik heb de website live gezet via [render](https://render.com/).
 Bekijk [hier](https://proof-of-concept-eakt.onrender.com/) de site.
 
 ### Review
-* Spacing
+Om 10:00 hadden we de afspraak bij FDND. Ik begon met presenteren en ik heb de belangrijkste functies laten zien zoals de grafieken, carousel en view transitions.
+
+* Ik denk dat je aardig in de buurt ben gekomen. 
+* Miscchien mag de spacing anders en kleine details. 
+* Goed dat het jou is gelukt ondanks dat jullie niet veel tijd hadden.
+* Heel tof ik had niet echt beeld bij hoe het zou verlopen maar ik ben erg verrast.
+
+**Vragen:**   
+* Hoe heb je de grafieken gemaakt? "Ik vond het via recharts heel erg lastig dus heb ik d3.js gebruikt en op deze manier heb ik toch grafieken kunnen maken."
 
 ## Vrijdag - 21-06-2024
